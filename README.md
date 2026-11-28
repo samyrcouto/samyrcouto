@@ -45,6 +45,6 @@
 ## Contato
 
 <p>
-<a href="https://www.linkedin.com/in/samyr-couto-12932834b/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/linkedin-light.svg"><img alt="LinkedIn" src="assets/buttons/linkedin-dark.svg"></picture></a>
+<a href="https://www.linkedin.com/in/samyrcouto/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/linkedin-light.svg"><img alt="LinkedIn" src="assets/buttons/linkedin-dark.svg"></picture></a>
 <a href="mailto:ssmyrcouto@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/email-light.svg"><img alt="Email" src="assets/buttons/email-dark.svg"></picture></a>
 </p>
