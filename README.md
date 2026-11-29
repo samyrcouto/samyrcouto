@@ -8,9 +8,7 @@
 
 <p><b>Desenvolvedor Back-end Júnior</b> · Java · Spring Boot · Oracle PL/SQL · Azure · São Paulo, SP</p>
 
-<p>Tecnólogo em Análise e Desenvolvimento de Sistemas pela FIAP (conclusão em dez/2026). Construo APIs REST em Java e Spring Boot, bancos de dados Oracle com PL/SQL, containers Docker e deploys na Microsoft Azure. Inglês avançado (Cambridge B1+).</p>
 
-<p>🟢 <b>Aberto a vagas de Desenvolvedor Júnior e Trainee</b>, principalmente em bancos, corretoras e fintechs. Disponibilidade imediata: presencial, híbrido ou remoto.</p>
 
 <br>
 
