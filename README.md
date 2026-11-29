@@ -6,10 +6,6 @@
 <a href="#contato"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav/contato-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/nav/contato-light.svg"><img alt="Contato" src="assets/nav/contato-dark.svg"></picture></a>
 </p>
 
-<p><b>Desenvolvedor Back-end Júnior</b> · Java · Spring Boot · Oracle PL/SQL · Azure · São Paulo, SP</p>
-
-
-
 <br>
 
 ## Projetos
@@ -21,12 +17,7 @@
 <a href="https://github.com/samyrcouto/IOT-Sistema-Reservatorio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/iot-reservoir-monitoring-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/iot-reservoir-monitoring-light.svg"><img alt="IoT Reservoir Monitoring: Monitoramento IoT com comunicação entre dispositivos e integração com banco de dados." src="assets/cards/iot-reservoir-monitoring-dark.svg" width="100%"></picture></a>
 </p>
 
-**Mais projetos**
 
-- [Dimdim Music](https://github.com/samyrcouto/dimdim-music-devops5): API REST em Java 21 e Spring Boot com deploy automatizado na Azure (App Service, Azure SQL, Application Insights).
-- [Projeto Agro na Azure](https://github.com/samyrcouto/DevOps-cp4): API Spring Boot e banco Oracle em containers Docker publicados no Azure Container Registry e Container Instances.
-- [Banco de dados do Projeto Agro](https://github.com/Group-GS/Gs-Banco): modelagem e scripts Oracle SQL.
-- [App mobile](https://github.com/samyrcouto/cp4-mobile): React Native, Expo, TypeScript e Firebase.
 
 <br>
 
